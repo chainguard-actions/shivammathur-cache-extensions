@@ -2,15 +2,15 @@
   "owner": "shivammathur",
   "repo": "cache-extensions",
   "version": "v1",
-  "commit_sha": "0769e8b0c165c62888174c0fe66557ca1616ae45",
+  "commit_sha": "566a4203069e7a8ec65272359982486cf59ce81c",
   "url": "https://github.com/shivammathur/cache-extensions",
   "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "dist_artifact": {
-    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/shivammathur/cache-extensions/v1/sha256-45629ca705e31dc342bc78c2fed7b5f7850e604b0088746370c1f995251fb5c2.tar.gz",
-    "sha256": "45629ca705e31dc342bc78c2fed7b5f7850e604b0088746370c1f995251fb5c2",
-    "size_bytes": 392950
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/shivammathur/cache-extensions/v1/sha256-2295a02d6deefbfde3a3930fac1c73ea14d8a67656b272a72b7d9239b660df6c.tar.gz",
+    "sha256": "2295a02d6deefbfde3a3930fac1c73ea14d8a67656b272a72b7d9239b660df6c",
+    "size_bytes": 395463
   }
 }
