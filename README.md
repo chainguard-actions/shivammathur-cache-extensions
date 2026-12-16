@@ -25,7 +25,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | 1.15.7 | [`1.15.7`](https://github.com/chainguard-actions/shivammathur-cache-extensions/tree/1.15.7) | [`ef484fc`](https://github.com/shivammathur/cache-extensions/commit/ef484fc4b573eeecdc4f58d949eb6803357a93e4) | — |
 | 1.15.8 | [`1.15.8`](https://github.com/chainguard-actions/shivammathur-cache-extensions/tree/1.15.8) | [`c33688c`](https://github.com/shivammathur/cache-extensions/commit/c33688ce81fd884ddd70d51cadeb62b6fb974750) | — |
 | 1.15.9 | [`1.15.9`](https://github.com/chainguard-actions/shivammathur-cache-extensions/tree/1.15.9) | [`0fb23b7`](https://github.com/shivammathur/cache-extensions/commit/0fb23b7eed24220c5400222d717ba04d43beeef8) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-cache-extensions/blob/1.15.9/HARDENING.md) |
-| v1 | [`v1`](https://github.com/chainguard-actions/shivammathur-cache-extensions/tree/v1) | [`566a420`](https://github.com/shivammathur/cache-extensions/commit/566a4203069e7a8ec65272359982486cf59ce81c) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-cache-extensions/blob/v1/HARDENING.md) |
+| v1 | [`v1`](https://github.com/chainguard-actions/shivammathur-cache-extensions/tree/v1) | [`30ef46a`](https://github.com/shivammathur/cache-extensions/commit/30ef46a0d5ab15b755ddba67f8240920d7f0e4ca) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-cache-extensions/blob/v1/HARDENING.md) |
 
 ## Privacy
 
